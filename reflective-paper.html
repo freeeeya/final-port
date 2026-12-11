@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EDS457 Reflective Report — GreenSort: An AI-Powered Gamified Waste Sorting Learning Platform for XJTLU">
+    <title>EDS457 Reflective Report — Yurui Liu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="paper-page">
+
+    <!-- Top navigation -->
+    <nav class="nav">
+        <a href="index.html" class="nav-logo">Yurui Liu</a>
+        <ul class="nav-links">
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="index.html#resume">Resume</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="paper">
+        <div class="container">
+
+            <a href="index.html#projects" class="paper-back">&larr; Back to Projects</a>
+
+            <header class="paper-header reveal">
+                <p class="paper-eyebrow">EDS457 · Reflective Report</p>
+                <h1 class="paper-title">GreenSort: An AI-Powered Gamified Waste Sorting Learning Platform for XJTLU</h1>
+                <p class="paper-author">Yurui Liu</p>
+                <p class="paper-affiliation">Xi&rsquo;an Jiaotong-Liverpool University</p>
+                <p class="paper-course">EDS457 &ndash; Integrating STEAM in the 21st Century Classroom</p>
+            </header>
+
+            <article class="paper-body">
+
+                <h2 class="paper-section-title">Section 1: Project Documentation</h2>
+
+                <div class="paper-block">
+                    <h3 class="paper-subheading">1.1 Project Title</h3>
+                    <p>GreenSort: An AI-Powered Gamified Waste Sorting Learning Platform for XJTLU</p>
+                </div>
+
+                <div class="paper-block">
+                    <h3 class="paper-subheading">1.2 Problem and Context</h3>
+                    <p>
+                        The inspiration for GreenSort emerged from our observations of everyday campus life at
+                        Xi&rsquo;an Jiaotong-Liverpool University (XJTLU). Although designated waste sorting bins are
+                        available on campus, we noticed that people often disposed of waste without paying sufficient
+                        attention to the appropriate categories. This prompted us to consider how educational
+                        interventions could encourage more informed waste sorting practices.
+                    </p>
+                    <p>
+                        Existing research suggests that positive environmental attitudes do not necessarily translate
+                        into appropriate behaviour. Aikowe and Mazancov&aacute; (2021) found that perceived behavioural
+                        control was the strongest predictor of university students' plastic waste sorting intentions.
+                        Similarly, &Aacute;rnad&oacute;ttir et al. (2019) identified a gap between students' intentions
+                        and actual behaviour, with only 56.9% of waste correctly sorted during baseline cafeteria
+                        observations. Their study also found that providing additional information alone did not
+                        significantly improve waste sorting behaviour.
+                    </p>
+                    <p>
+                        Considering XJTLU's international educational environment, students and teaching staff from
+                        different linguistic and cultural backgrounds may also have varying levels of familiarity with
+                        Suzhou's waste sorting standards. Therefore, we identified all current XJTLU students and
+                        teaching staff as our target users.
+                    </p>
+                    <p>
+                        We developed GreenSort as a bilingual, AI-powered and gamified learning platform that combines
+                        knowledge acquisition, simulated waste sorting practice and personalised feedback. By addressing
+                        an authentic campus sustainability issue, the project explores how STEAM education and digital
+                        technologies can support more informed environmental decision-making.
+                    </p>
+                    <p class="ai-note">[AI-Assisted Drafting: ChatGPT, OpenAI, 2026]</p>
+                </div>
+
+                <div class="paper-block">
+                    <h3 class="paper-subheading">1.3 Project Goals</h3>
+                    <p>
+                        The primary goal of GreenSort is to improve waste sorting knowledge and practical classification
+                        skills among XJTLU students and teaching staff. Through interactive learning, simulated waste
+                        sorting games and AI-assisted enquiries, the project aims to bridge the gap between theoretical
+                        knowledge and everyday practice. Its bilingual design seeks to accommodate users from diverse
+                        linguistic and cultural backgrounds, while personalised learning feedback helps users identify
+                        and address their weaknesses. Ultimately, the project aims to encourage responsible
+                        environmental behaviour and contribute to a more sustainable campus through the meaningful
+                        integration of STEAM disciplines.
+                    </p>
+                    <p class="ai-note">[AI-Assisted Polishing: ChatGPT, OpenAI, 2026]</p>
+                </div>
+
+                <div class="paper-block">
+                    <h3 class="paper-subheading">1.4 Final Artifact</h3>
+                    <p>
+                        GreenSort is a bilingual, gamified waste sorting learning website designed for XJTLU students
+                        and teaching staff. Based on Suzhou's waste sorting standards, it consists of four
+                        interconnected learning spaces.
+                    </p>
+                    <p>
+                        The Learning Zone contains six chapters, with an 80% quiz score required to unlock corresponding
+                        games. The Game Zone offers first-person waste sorting activities through learning, timed
+                        challenge and weakness review modes. The Search Zone includes a bilingual knowledge base covering
+                        44 waste items and EcoBuddy, a GLM-powered AI assistant that provides waste sorting guidance,
+                        disposal recommendations and relevant source links.
+                    </p>
+                    <p>
+                        The My Learning section tracks learning progress, calculates category-specific accuracy,
+                        visualises classification performance through a confusion matrix and provides personalised
+                        recommendations and mistake review. Learning records are stored locally in the browser.
+                    </p>
+                    <p>
+                        The platform adopts an environmentally themed visual design and supports Chinese&ndash;English
+                        language switching. Figures 1&ndash;7 illustrate its main interfaces.
+                    </p>
+                    <p class="paper-link-row">
+                        Website:
+                        <a href="https://green-sort.netlify.app/" class="paper-link" target="_blank" rel="noopener">
+                            green-sort.netlify.app
+                        </a>
+                    </p>
+                    <p class="ai-note">[AI-Assisted Polishing: ChatGPT, OpenAI, 2026]</p>
+                </div>
+
+                <figure class="paper-figure">
+                    <div class="figure-frame">
+                        <img src="images/figure-1.png" alt="Homepage of the GreenSort Platform">
+                    </div>
+                    <figcaption>
+                        <p class="figure-label">Figure 1</p>
+                        <p class="figure-title">Homepage of the GreenSort Platform</p>
+                        <p class="figure-note">
+                            Note. Screenshot of GreenSort developed by the project team.
+                            [AI-Assisted Website Development: TRAE, ByteDance, 2026]
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <figure class="paper-figure">
+                    <div class="figure-frame">
+                        <img src="images/figure-2.png" alt="Learning Zone and Chapter Structure">
+                    </div>
+                    <figcaption>
+                        <p class="figure-label">Figure 2</p>
+                        <p class="figure-title">Learning Zone and Chapter Structure</p>
+                        <p class="figure-note">
+                            Note. Screenshot of the chapter-based learning interface.
+                            [AI-Assisted Website Development: TRAE, ByteDance, 2026]
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <figure class="paper-figure">
+                    <div class="figure-frame">
+                        <img src="images/figure-3.png" alt="Game Zone and Challenge Modes">
+                    </div>
+                    <figcaption>
+                        <p class="figure-label">Figure 3</p>
+                        <p class="figure-title">Game Zone and Challenge Modes</p>
+                        <p class="figure-note">
+                            Note. Screenshot of available game modes.
+                            [AI-Assisted Website Development: TRAE, ByteDance, 2026]
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <figure class="paper-figure">
+                    <div class="figure-frame">
+                        <img src="images/figure-4.png" alt="First-Person Waste Sorting Simulation">
+                    </div>
+                    <figcaption>
+                        <p class="figure-label">Figure 4</p>
+                        <p class="figure-title">First-Person Waste Sorting Simulation</p>
+                        <p class="figure-note">
+                            Note. Screenshot of the interactive campus waste sorting game.
+                            [AI-Assisted Website Development: TRAE, ByteDance, 2026]
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <figure class="paper-figure">
+                    <div class="figure-frame">
+                        <img src="images/figure-5.png" alt="Waste Sorting Knowledge Base and Search Interface">
+                    </div>
+                    <figcaption>
+                        <p class="figure-label">Figure 5</p>
+                        <p class="figure-title">Waste Sorting Knowledge Base and Search Interface</p>
+                        <p class="figure-note">
+                            Note. Screenshot of the bilingual knowledge base and search interface.
+                            [AI-Assisted Website Development: TRAE, ByteDance, 2026]
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <figure class="paper-figure">
+                    <div class="figure-frame">
+                        <img src="images/figure-6.png" alt="EcoBuddy AI Assistant and Example Waste Sorting Interactions">
+                    </div>
+                    <figcaption>
+                        <p class="figure-label">Figure 6</p>
+                        <p class="figure-title">EcoBuddy AI Assistant and Example Waste Sorting Interactions</p>
+                        <p class="figure-note">
+                            Note. Screenshot of two question-and-answer interactions and source links. The status
+                            indicator reports that the backend is configured but the call has not yet been verified.
+                            [AI-Assisted Website Development: TRAE, ByteDance, 2026]
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <figure class="paper-figure">
+                    <div class="figure-frame">
+                        <img src="images/figure-7.png" alt="Personalised Learning Dashboard and Confusion Matrix">
+                    </div>
+                    <figcaption>
+                        <p class="figure-label">Figure 7</p>
+                        <p class="figure-title">Personalised Learning Dashboard and Confusion Matrix</p>
+                        <p class="figure-note">
+                            Note. Screenshot of demonstration learning records; these data do not establish learning
+                            gains among target users.
+                            [AI-Assisted Website Development: TRAE, ByteDance, 2026]
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <h2 class="paper-section-title paper-section-title--spaced">Section 2: Individual Reflection</h2>
+
+                <div class="paper-block">
+                    <h3 class="paper-subheading">2.1 STEAM Integration and Conceptual Understanding</h3>
+                    <p>
+                        GreenSort integrates all five STEAM disciplines to address an authentic campus sustainability
+                        problem. Belbase et al. (2022) describe STEAM education as an interdisciplinary approach
+                        connecting knowledge and skills across disciplinary boundaries. Our project combines these
+                        disciplines to create a meaningful digital learning experience for the campus community.
+                    </p>
+                    <p>
+                        Science (S) provides the knowledge foundation of GreenSort. The learning content focuses on
+                        environmental sustainability, material properties and appropriate waste disposal based on
+                        Suzhou's waste sorting standards. Scientific knowledge is translated into interactive
+                        classification tasks, connecting environmental concepts with everyday campus practices.
+                    </p>
+                    <p>
+                        Technology (T) enables the delivery of environmental knowledge through a bilingual digital
+                        platform. We adopted Vibe Coding through TRAE to translate educational ideas into website
+                        functions, used GitHub for code management and Netlify for website deployment. EcoBuddy
+                        integrates Zhipu AI's GLM model through a Netlify Function to provide waste sorting guidance
+                        beyond predefined learning content. Together, these technologies support an accessible and
+                        interactive learning environment. However, AI-generated information requires critical
+                        evaluation against reliable sources.
+                    </p>
+                    <p>
+                        Engineering (E) is reflected in the systematic design and iterative development of the website.
+                        Integrating chapter quizzes, game-unlocking mechanisms and learning records required
+                        consideration of relationships between modules. This reflects design thinking, which emphasises
+                        collaborative problem-solving, prototyping and iteration (Panke, 2019).
+                    </p>
+                    <p>
+                        Arts (A) contributes to visual communication and user experience. GreenSort uses an
+                        environmentally themed colour palette, recognisable icons and an illustrated campus environment.
+                        The first-person game transforms abstract classification rules into simulated practice
+                        (Figure 4). Leavy et al. (2023) highlight the insufficient attention given to arts-related
+                        learning in technology-enhanced STEAM education. This encouraged me to recognise that artistic
+                        design should support understanding and interaction rather than merely decorate the website.
+                    </p>
+                    <p>
+                        Mathematics (M) supports data-informed learning through score calculations, category-specific
+                        accuracy and a confusion matrix (Figure 7). These representations help users identify
+                        classification errors and monitor progress. Nevertheless, high game accuracy does not
+                        necessarily demonstrate improved real-world waste sorting behaviour.
+                    </p>
+                    <p>
+                        The integration becomes particularly evident in the sorting game, where scientific
+                        classification rules inform engineering logic, technology enables interaction, artistic design
+                        represents realistic situations, and mathematics measures performance. Each discipline
+                        contributes to a shared educational purpose.
+                    </p>
+                    <p>
+                        As the member responsible for project planning and prompt design, I developed a deeper
+                        understanding of how interdisciplinary educational ideas can be translated into digital design
+                        requirements. This aligns with Papert and Harel's (1991) constructionism, which emphasises
+                        knowledge construction through creating shareable artifacts. However, producing a functional
+                        website through AI assistance does not automatically demonstrate mastery of every STEAM
+                        discipline. I therefore recognise the importance of critically evaluating both the learning
+                        process and the final product.
+                    </p>
+                    <p class="ai-note">[AI-Assisted Drafting: ChatGPT, OpenAI, 2026]</p>
+                </div>
+
+                <div class="paper-block">
+                    <h3 class="paper-subheading">2.2 Individual Contribution</h3>
+                    <p>
+                        My primary responsibility in the GreenSort project was project planning and prompt design.
+                        During the initial planning stage, I worked with my teammates to identify the campus waste
+                        sorting problem, define our target audience and establish the educational objectives of the
+                        platform.
+                    </p>
+                    <p>
+                        Through group discussions, we collaboratively developed four interconnected functional modules:
+                        the Learning Zone, Game Zone, Search Zone and My Learning. I contributed to planning a coherent
+                        learning pathway that connected knowledge acquisition, practical exercises, information
+                        enquiries and personalised feedback.
+                    </p>
+                    <p>
+                        My most substantial individual contribution was developing eight structured coding prompts with
+                        the assistance of ChatGPT. These prompts translated our shared educational ideas into specific
+                        development requirements, covering website structure, visual design, learning content, game
+                        mechanics, AI integration and learning analytics. They provided a foundation for my teammates'
+                        subsequent implementation through TRAE.
+                    </p>
+                    <p>
+                        During the iterative development process, I participated in website functionality testing and
+                        group discussions about design improvements, including replacing the conventional quiz-like
+                        game with a first-person waste sorting simulation. I also contributed to preparing the final
+                        presentation slides to communicate our project design, development process and outcomes.
+                    </p>
+                    <p>
+                        Although I was not primarily responsible for coding or deployment, my role connected
+                        pedagogical intentions with technical implementation. This experience helped me recognise the
+                        importance of clear communication, systematic planning, collaborative decision-making and
+                        critical human judgement in AI-assisted educational development.
+                    </p>
+                    <p class="ai-note">[AI-Assisted Polishing: ChatGPT, OpenAI, 2026]</p>
+                </div>
+
+                <div class="paper-block">
+                    <h3 class="paper-subheading">2.3 Evidence of Learning and Contribution</h3>
+                    <p>
+                        The primary evidence of my individual contribution is the eight structured coding prompts that
+                        I developed with the assistance of ChatGPT (see Appendix A). Table 1 summarises their
+                        development focus and educational purposes. Rather than generating a single general instruction,
+                        I divided the development process into manageable stages, translating our shared educational
+                        objectives into specific functional requirements.
+                    </p>
+                    <p>
+                        For example, Prompt 03 established a structured learning pathway in which users complete chapter
+                        quizzes and achieve at least 80% accuracy before unlocking corresponding games. Prompt 06
+                        specified learning analytics functions, including progress tracking, a confusion matrix and a
+                        mistake notebook. These requirements demonstrate my attempt to connect educational design with
+                        technical functionality. The corresponding features are visible in Figures 2 and 7.
+                    </p>
+                    <p>
+                        The TRAE conversation records provide additional evidence of our collaborative development and
+                        iterative refinement processes (see Appendix B). Our team identified limitations in the initial
+                        quiz-like game and collaboratively proposed a first-person waste sorting simulation. The final
+                        game interface (Figure 4) illustrates how this design decision was translated into an
+                        interactive digital experience. The records also document technical challenges related to AI
+                        integration and search coverage, highlighting the importance of testing and iterative
+                        refinement.
+                    </p>
+                    <p>
+                        From a constructionist perspective, creating a meaningful digital artifact provided
+                        opportunities to construct knowledge through practical engagement (Papert &amp; Harel, 1991). My
+                        learning extended beyond writing prompts to understanding the relationships between educational
+                        objectives, functional requirements and technological implementation. This is consistent with
+                        the findings of Gama et al. (2025), who suggest that Vibe Coding can support rapid prototyping,
+                        interdisciplinary collaboration and prompt engineering skills.
+                    </p>
+                    <p>
+                        However, the development process also revealed limitations in my technical understanding. As
+                        Geng et al. (2026) observed, students using Vibe Coding often rely on prompting and functional
+                        testing rather than directly examining generated code. Similarly, my contribution primarily
+                        involved specifying requirements and evaluating visible outputs rather than independently
+                        reviewing the underlying code.
+                    </p>
+                    <p>
+                        Therefore, these artifacts demonstrate my development in educational planning, structured
+                        problem-solving and AI-assisted design, while also revealing areas requiring further
+                        improvement, particularly programming literacy and independent technical evaluation.
+                    </p>
+
+                    <p class="table-label">Table 1</p>
+                    <p class="table-title">Overview of the Eight Coding Prompts Developed for GreenSort</p>
+                    <div class="table-scroll">
+                        <table class="paper-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Prompt</th>
+                                    <th scope="col">Development focus</th>
+                                    <th scope="col">Educational or technical purpose</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>01</td>
+                                    <td>Website architecture</td>
+                                    <td>Establish the overall platform structure and bilingual interface</td>
+                                </tr>
+                                <tr>
+                                    <td>02</td>
+                                    <td>Knowledge base</td>
+                                    <td>Ensure consistent waste sorting information across modules</td>
+                                </tr>
+                                <tr>
+                                    <td>03</td>
+                                    <td>Learning Zone</td>
+                                    <td>Establish a structured learning and assessment pathway</td>
+                                </tr>
+                                <tr>
+                                    <td>04</td>
+                                    <td>Game Zone</td>
+                                    <td>Support interactive and practical waste sorting exercises</td>
+                                </tr>
+                                <tr>
+                                    <td>05</td>
+                                    <td>Search and AI integration</td>
+                                    <td>Provide accessible information and intelligent learning support</td>
+                                </tr>
+                                <tr>
+                                    <td>06</td>
+                                    <td>Personal learning dashboard</td>
+                                    <td>Enable progress tracking and personalised feedback</td>
+                                </tr>
+                                <tr>
+                                    <td>07</td>
+                                    <td>System integration and testing</td>
+                                    <td>Ensure functional consistency across modules</td>
+                                </tr>
+                                <tr>
+                                    <td>08</td>
+                                    <td>Security and deployment</td>
+                                    <td>Support secure and accessible website operation</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="table-note">
+                        Note. The prompts were developed by the author with assistance from ChatGPT.
+                        [AI-Assisted: ChatGPT, OpenAI, 2026]
+                    </p>
+
+                    <p class="ai-note">[AI-Assisted Drafting: ChatGPT, OpenAI, 2026]</p>
+                </div>
+
+                <div class="paper-block">
+                    <h3 class="paper-subheading">2.4 Engagement with Literature</h3>
+                    <p>
+                        The development of GreenSort can be critically examined through literature on STEAM education,
+                        constructionism, design thinking and AI-assisted programming. Belbase et al. (2022) emphasise
+                        the integration of disciplinary knowledge through authentic problem-solving, while Leavy et al.
+                        (2023) highlight both the potential of emerging technologies and the insufficient attention
+                        given to arts-related learning. These perspectives helped me understand that STEAM integration
+                        should involve meaningful connections between disciplines rather than simply incorporating
+                        technological tools or visual elements.
+                    </p>
+                    <p>
+                        Constructionism provides a theoretical foundation for understanding my learning experience.
+                        Papert and Harel (1991) argue that knowledge construction is particularly meaningful when
+                        learners actively create shareable artifacts. Through developing structured prompts and
+                        participating in website design, I transformed abstract educational ideas into practical
+                        requirements. However, applying constructionism to AI-assisted development raises an important
+                        question: whether creating a functional artifact necessarily involves meaningful knowledge
+                        construction when substantial technical work is delegated to AI. In my case, the process
+                        developed my educational design skills, but my understanding of the underlying code remained
+                        limited.
+                    </p>
+                    <p>
+                        Design thinking complements constructionism by providing a human-centred approach to
+                        problem-solving. Brown (2008) emphasises the relationship between human needs, technological
+                        feasibility and iterative innovation. Panke (2019) further explores its educational potential and
+                        limitations. Our decision to replace the quiz-like game with a first-person simulation reflects
+                        the iterative nature of design thinking. Nevertheless, our initial problem identification relied
+                        mainly on informal campus observations. These observations provided a meaningful starting point
+                        but were insufficient to establish the needs of all intended users. More systematic user
+                        research could have strengthened our design decisions.
+                    </p>
+                    <p>
+                        Research on Vibe Coding further supports a critical interpretation of our development process.
+                        Gama et al. (2025) found that Vibe Coding facilitated rapid prototyping, interdisciplinary
+                        collaboration and prompt engineering, while also revealing limitations in software engineering
+                        practices. Similarly, Geng et al. (2026) observed that students frequently relied on prompts and
+                        functional testing rather than direct code examination. Kshetri and Voas (2026) also argue that
+                        AI can make software development more accessible, but it may create problems with reliability
+                        and maintainability. These findings resonate with my experience of translating educational
+                        requirements into prompts without independently implementing the underlying code. This is an
+                        important limitation of my role.
+                    </p>
+                    <p>
+                        Together, constructionism and design thinking explain complementary aspects of my experience:
+                        learning through creating and improving through designing. Vibe Coding made these processes more
+                        accessible, but accessibility should not be confused with technical competence. As a future
+                        educator, I realise that although AI can make STEAM projects easier to develop, students still
+                        need to think independently, understand what they are doing and evaluate the results generated by
+                        AI.
+                    </p>
+                    <p class="ai-note">[AI-Assisted Drafting: ChatGPT, OpenAI, 2026]</p>
+                </div>
+
+                <div class="paper-block">
+                    <h3 class="paper-subheading">2.5 Feedback and Iterative Improvement</h3>
+                    <p>
+                        During the development of GreenSort, we collected feedback through internal group testing and
+                        external user evaluation. We invited an XJTLU student, who belonged to our target audience, to
+                        explore the website and provide written feedback (see Appendix C). The feedback covered visual
+                        design, functionality, gamification and user experience.
+                    </p>
+                    <p>
+                        The student responded positively to the green visual theme, bilingual support, confusion matrix
+                        and EcoBuddy AI assistant. The student also appreciated the drag-and-drop mechanics and timed
+                        challenges. However, the main suggestion was to introduce sound effects to make the website more
+                        responsive and engaging. The student specifically suggested adding audio cues when clicking
+                        buttons, interacting with waste items and receiving correct or incorrect answers.
+                    </p>
+                    <p>
+                        Based on this feedback, our team used TRAE to add sound effects to website buttons and introduce
+                        different audio cues for correct and incorrect answers. This improvement aimed to provide more
+                        immediate feedback and strengthen the interactive learning experience. The relevant development
+                        instructions are documented in Appendix B.
+                    </p>
+                    <p>
+                        Internal testing also contributed to several improvements. For example, we replaced the initial
+                        quiz-like game with a first-person waste sorting simulation after recognising its limited
+                        interactivity. We also adjusted the backend configuration to address AI connection issues and
+                        expanded search aliases to improve search coverage without adding unverified items.
+                    </p>
+                    <p>
+                        These improvements reflect the iterative nature of design thinking, which emphasises identifying
+                        problems and refining solutions based on feedback (Panke, 2019). As a participant in website
+                        testing and group discussions, I realised that features that seemed sufficient from a designer's
+                        perspective might not fully meet users' expectations.
+                    </p>
+                    <p>
+                        However, our feedback collection had limitations. We received external feedback from only one
+                        student, whose opinions cannot represent the entire XJTLU community. Furthermore, positive
+                        comments about engagement do not necessarily demonstrate improved learning outcomes. The
+                        educational impact of the added sound effects also remains unmeasured. In future evaluations, I
+                        would invite more students and teaching staff to participate and use structured questionnaires
+                        and learning assessments to collect more reliable evidence.
+                    </p>
+                    <p class="ai-note">[AI-Assisted Polishing: ChatGPT, OpenAI, 2026]</p>
+                </div>
+
+                <div class="paper-block">
+                    <h3 class="paper-subheading">2.6 Project Outcome and Learning</h3>
+                    <p>
+                        The final outcome of our project was GreenSort, a bilingual waste sorting learning platform that
+                        combines educational content, interactive games, AI assistance and personalised learning
+                        feedback. Through its development, I gained a better understanding of the four learning outcomes
+                        of this module.
+                    </p>
+                    <p>
+                        Regarding LO A, I developed a deeper understanding of STEAM education and its interdisciplinary
+                        nature. I realised that STEAM is not simply a combination of five disciplines, but an approach to
+                        solving real-world problems by connecting different types of knowledge. Constructionism and
+                        design thinking also helped me understand the importance of learning through making and
+                        improving through feedback.
+                    </p>
+                    <p>
+                        Regarding LO B, I experienced research-led project-based learning by working with my teammates
+                        to address a real campus problem. The process of planning, designing, testing and improving
+                        GreenSort developed my collaboration, communication and problem-solving skills.
+                    </p>
+                    <p>
+                        Regarding LO C, I learned how to use AI tools and structured prompts to support educational
+                        development. Vibe Coding made website development more accessible to me despite my limited
+                        programming experience. However, I also realised that AI-generated outputs require human
+                        judgement and careful testing.
+                    </p>
+                    <p>
+                        Regarding LO D, I gained a better understanding of how learning data can support educational
+                        decisions. The confusion matrix and category-specific accuracy can help identify learning
+                        difficulties, while user feedback can guide design improvements. However, limited testing data
+                        cannot demonstrate the overall effectiveness of the platform.
+                    </p>
+                    <p>
+                        Overall, this project helped me connect educational theories with practical design. As a future
+                        educator, I hope to apply these skills to other educational contexts while continuing to
+                        improve my technical knowledge and evaluation skills.
+                    </p>
+                </div>
+
+                <div class="paper-block">
+                    <h3 class="paper-subheading">2.7 AI Use Statement</h3>
+                    <p>
+                        AI tools were used in both project development and report preparation. During development, I
+                        used ChatGPT for project planning, prompt design and technical troubleshooting, particularly
+                        when encountering AI integration issues. Our team used TRAE for website development, debugging
+                        and functional improvements. Zhipu AI's GLM model provided waste sorting guidance. We evaluated
+                        AI-generated outputs through group discussions, functional testing and prompt revisions.
+                    </p>
+                    <p>
+                        For this report, I used XJTLU LibAI to search for and organise academic literature. ChatGPT
+                        helped me structure my ideas, organise my reflections and develop English drafts and
+                        translations based on my actual project experiences. I checked factual claims against project
+                        evidence and clarified my own contributions. The reflections were grounded in my experiences.
+                    </p>
+                </div>
+
+                <h2 class="paper-section-title paper-section-title--spaced">Section 3: Future Development</h2>
+
+                <div class="paper-block">
+                    <p>
+                        If we continue developing GreenSort, my first priority would be to conduct more extensive user
+                        testing. As our current external feedback comes from only one student, I would invite more
+                        Chinese and international students and teaching staff to evaluate the platform through
+                        questionnaires and interviews.
+                    </p>
+                    <p>
+                        I would also introduce pre- and post-tests to examine whether GreenSort improves users' waste
+                        sorting knowledge. &Aacute;rnad&oacute;ttir et al. (2019) found that providing additional
+                        information alone did not significantly improve waste sorting behaviour. Therefore, observing
+                        users' actual waste disposal practices would help evaluate the long-term educational impact of
+                        the platform.
+                    </p>
+                    <p>
+                        Another improvement would be to expand the waste sorting knowledge base and regularly check
+                        EcoBuddy's responses against official Suzhou waste sorting guidance. I would also like to improve
+                        my programming knowledge to better understand and evaluate AI-generated code.
+                    </p>
+                    <p>
+                        Finally, we could explore opportunities to collaborate with XJTLU's campus sustainability
+                        initiatives. For example, QR codes linking to GreenSort could be placed near campus waste
+                        sorting bins with the university's permission. This would allow users to access learning
+                        resources when they encounter real waste sorting problems, extending the project beyond the
+                        classroom and supporting everyday environmental education.
+                    </p>
+                </div>
+
+                <h2 class="paper-section-title paper-section-title--spaced">References</h2>
+
+                <ul class="paper-references">
+                    <li>
+                        Aikowe, L. D., &amp; Mazancov&aacute;, J. (2021). Plastic waste sorting intentions among
+                        university students. <em>Sustainability, 13</em>(14), Article 7526.
+                        <a href="https://doi.org/10.3390/su13147526" class="ref-link" target="_blank" rel="noopener">https://doi.org/10.3390/su13147526</a>
+                    </li>
+                    <li>
+                        &Aacute;rnad&oacute;ttir, &Aacute;. D., Kok, G., van Gils, S., &amp; ten Hoor, G. A. (2019).
+                        Waste separation in cafeterias: A study among university students in the Netherlands.
+                        <em>International Journal of Environmental Research and Public Health, 16</em>(1), Article 93.
+                        <a href="https://doi.org/10.3390/ijerph16010093" class="ref-link" target="_blank" rel="noopener">https://doi.org/10.3390/ijerph16010093</a>
+                    </li>
+                    <li>
+                        Belbase, S., Mainali, B. R., Kasemsukpipat, W., Tairab, H., Gochoo, M., &amp; Jarrah, A. (2022).
+                        At the dawn of science, technology, engineering, arts, and mathematics (STEAM) education:
+                        Prospects, priorities, processes, and problems.
+                        <em>International Journal of Mathematical Education in Science and Technology, 53</em>(11),
+                        2919&ndash;2955.
+                        <a href="https://doi.org/10.1080/0020739X.2021.1922943" class="ref-link" target="_blank" rel="noopener">https://doi.org/10.1080/0020739X.2021.1922943</a>
+                    </li>
+                    <li>
+                        Brown, T. (2008). Design thinking. <em>Harvard Business Review, 86</em>(6), 84&ndash;92.
+                        <a href="https://hbr.org/2008/06/design-thinking" class="ref-link" target="_blank" rel="noopener">https://hbr.org/2008/06/design-thinking</a>
+                    </li>
+                    <li>
+                        Gama, K., Calegario, F., Jackson, V., Nolte, A., Morais, L. A., &amp; Garcia, V. (2025).
+                        &ldquo;Can you feel the vibes?&rdquo;: An exploration of novice programmer engagement with vibe
+                        coding [Preprint]. arXiv.
+                        <a href="https://doi.org/10.48550/arXiv.2512.02750" class="ref-link" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2512.02750</a>
+                    </li>
+                    <li>
+                        Geng, F., Shah, A., Li, H., Mulla, N., Swanson, S., Soosai Raj, G., Zingaro, D., &amp; Porter, L.
+                        (2026). Exploring student-AI interactions in vibe coding. In
+                        <em>Proceedings of the 28th Australasian Computing Education Conference</em> (pp. 45&ndash;54).
+                        Association for Computing Machinery.
+                        <a href="https://doi.org/10.1145/3786228.3786236" class="ref-link" target="_blank" rel="noopener">https://doi.org/10.1145/3786228.3786236</a>
+                    </li>
+                    <li>
+                        Kshetri, N., &amp; Voas, J. (2026). Is vibe coding the future of software?
+                        <em>Computer, 59</em>(3), 100&ndash;104.
+                        <a href="https://doi.org/10.1109/MC.2025.3634712" class="ref-link" target="_blank" rel="noopener">https://doi.org/10.1109/MC.2025.3634712</a>
+                    </li>
+                    <li>
+                        Leavy, A., Dick, L., Meletiou-Mavrotheris, M., Paparistodemou, E., &amp; Stylianou, E. (2023). The
+                        prevalence and use of emerging technologies in STEAM education: A systematic review of the
+                        literature. <em>Journal of Computer Assisted Learning, 39</em>(4), 1061&ndash;1082.
+                        <a href="https://doi.org/10.1111/jcal.12806" class="ref-link" target="_blank" rel="noopener">https://doi.org/10.1111/jcal.12806</a>
+                    </li>
+                    <li>
+                        Panke, S. (2019). Design thinking in education: Perspectives, opportunities and challenges.
+                        <em>Open Education Studies, 1</em>(1), 281&ndash;306.
+                        <a href="https://doi.org/10.1515/edu-2019-0022" class="ref-link" target="_blank" rel="noopener">https://doi.org/10.1515/edu-2019-0022</a>
+                    </li>
+                    <li>
+                        Papert, S., &amp; Harel, I. (1991). Situating constructionism. In I. Harel &amp; S. Papert (Eds.),
+                        <em>Constructionism</em> (pp. 1&ndash;11). Ablex Publishing Corporation.
+                    </li>
+                </ul>
+
+            </article>
+
+            <footer class="paper-footer">
+                <a href="index.html#projects" class="btn btn-primary">&larr; Back to Projects</a>
+            </footer>
+
+        </div>
+    </main>
+
+    <script>
+        // Same scroll-reveal behaviour as the main site
+        (function () {
+            var els = document.querySelectorAll(".reveal");
+            if ("IntersectionObserver" in window) {
+                var observer = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("visible");
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.15 });
+                els.forEach(function (el) { observer.observe(el); });
+            } else {
+                els.forEach(function (el) { el.classList.add("visible"); });
+            }
+        })();
+    </script>
+
+</body>
+</html>
